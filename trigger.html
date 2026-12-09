@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>林哲暉 Kuke｜電商與供應鏈 履歷</title>
+<meta name="description" content="林哲暉 Kuke — 理工背景的電商與供應鏈人員。從 0 架設 Shopify 官網、經營 3 個品牌 × 5 個電商平台、主導 ERP 系統轉換、處理受管制商品跨境進口查驗。">
+<meta property="og:title" content="林哲暉 Kuke｜電商與供應鏈 履歷">
+<meta property="og:description" content="從 0 架設 Shopify 官網、經營 3 個品牌 × 5 個電商平台、主導 ERP 系統轉換、處理受管制商品跨境進口查驗。">
+<meta property="og:image" content="https://carsonlin33-arch.github.io/RESUME/HEADD.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* ========== 配色：霧灰底 × 深藍字 × 鋼藍重點色 ========== */
+:root{
+  --bg:#e7eaee;          /* 頁面底色：霧灰，不刺眼也不暗 */
+  --surface:#f7f8fa;     /* 卡片：比底色亮一階 */
+  --surface-2:#ffffff;
+  --inset:#eef1f4;       /* 卡片內的小區塊 */
+  --line:#d6dbe2;
+  --line-strong:#c3cad4;
+  --text:#1b2533;        /* 深藍黑 */
+  --soft:#3b4757;
+  --muted:#667285;
+  --accent:#1f5f8b;      /* 鋼藍 */
+  --accent-2:#2c7a8c;    /* 藍綠 */
+  --accent-soft:#dbe7f0;
+  --shadow:0 1px 2px rgba(20,32,50,.06),0 8px 24px rgba(20,32,50,.06);
+  --radius:16px;
+  --maxw:1080px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{
+  font-family:'Poppins','Noto Sans TC',sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.75;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+a{color:inherit}
+img{max-width:100%;display:block}
+ul{list-style:none}
+.bg{position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(900px 520px at 0% -10%,rgba(31,95,139,.10),transparent 60%),
+    radial-gradient(700px 500px at 100% 20%,rgba(44,122,140,.07),transparent 60%),
+    var(--bg);
+}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+
+/* ========== 導覽列 ========== */
+.nav{position:sticky;top:0;z-index:100;
+  background:rgba(247,248,250,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:62px}
+.nav-brand{font-weight:700;white-space:nowrap;text-decoration:none;color:var(--text)}
+.nav-brand span{color:var(--accent)}
+.nav-links{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{padding:7px 13px;border-radius:8px;font-size:.9rem;color:var(--soft);
+  text-decoration:none;white-space:nowrap;transition:background .2s,color .2s}
+.nav-links a:hover{background:var(--inset);color:var(--text)}
+.nav-links a.active{background:var(--accent);color:#fff}
+
+/* ========== 共用 ========== */
+section{padding:68px 0 8px}
+.eyebrow{font-size:.78rem;letter-spacing:3px;text-transform:uppercase;color:var(--accent-2);font-weight:700;margin-bottom:6px}
+h2.title{font-size:clamp(1.6rem,3vw,2.15rem);font-weight:900;line-height:1.3;margin-bottom:10px;color:var(--text)}
+.lead{color:var(--soft);max-width:760px;margin-bottom:28px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
+.card-hover{transition:border-color .25s,transform .25s,box-shadow .25s}
+.card-hover:hover{border-color:var(--line-strong);transform:translateY(-3px);box-shadow:0 2px 4px rgba(20,32,50,.06),0 14px 32px rgba(20,32,50,.10)}
+.grid{display:grid;gap:20px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{font-size:.8rem;padding:3px 11px;border-radius:999px;background:var(--accent-soft);color:#174a6d;border:1px solid #c6d8e6}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:999px;
+  font-weight:600;font-size:.94rem;text-decoration:none;cursor:pointer;border:1px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s;font-family:inherit}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(31,95,139,.25)}
+.btn-primary:hover{background:#184e73;transform:translateY(-2px)}
+.btn-ghost{background:var(--surface-2);border-color:var(--line-strong);color:var(--text)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.check li,.dot li{position:relative;padding-left:22px;margin:6px 0;color:var(--soft)}
+.dot li::before{content:'';position:absolute;left:4px;top:.72em;width:6px;height:6px;border-radius:50%;background:var(--accent-2)}
+.check li::before{content:'✓';position:absolute;left:0;color:var(--accent-2);font-weight:700}
+.check li strong,.dot li strong{color:var(--text);font-weight:700}
+h3{font-size:1.2rem;font-weight:700;margin-bottom:4px;color:var(--text)}
+h4{font-size:.92rem;font-weight:700;color:var(--accent);margin:20px 0 8px;letter-spacing:.5px}
+.sub{color:var(--muted);font-size:.9rem}
+
+/* ========== Hero ========== */
+.hero{padding:56px 0 16px}
+.hero-card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:44px;box-shadow:var(--shadow);
+  border-top:5px solid var(--accent)}
+.hero-grid{display:grid;grid-template-columns:1fr 220px;gap:44px;align-items:center}
+.hero h1{font-size:clamp(2.3rem,5.5vw,3.3rem);font-weight:900;line-height:1.15;margin-bottom:6px}
+.hero h1 .en{font-family:'Poppins';font-weight:500;font-size:.42em;color:var(--muted);margin-left:10px;vertical-align:middle}
+.hero .role{font-size:1.12rem;font-weight:700;color:var(--accent);margin-bottom:12px}
+.hero .pitch{color:var(--soft);font-size:1.02rem;max-width:620px;margin-bottom:20px}
+.hero .meta{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--muted);font-size:.9rem;margin-bottom:24px}
+.hero .meta a{text-decoration:none}
+.hero .meta a:hover{color:var(--accent)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.avatar{width:220px;aspect-ratio:3/4;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px}
+.stat{padding:18px 20px;border-radius:14px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow)}
+.stat b{display:block;font-family:'Poppins';font-size:1.75rem;line-height:1.25;font-weight:700;color:var(--accent)}
+.stat span{color:var(--muted);font-size:.86rem}
+
+/* ========== 核心能力 ========== */
+.skill-card .icon{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.25rem;
+  background:var(--accent-soft);margin-bottom:14px}
+.skill-card p{color:var(--soft);font-size:.94rem;margin:6px 0 12px}
+.proof{font-size:.86rem;color:var(--accent);font-weight:700;text-decoration:none}
+.proof:hover{text-decoration:underline}
+
+/* ========== 專案 ========== */
+.project{margin-bottom:24px;padding:34px}
+.badge{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:1px;padding:3px 11px;border-radius:999px;
+  background:var(--accent);color:#fff;margin-bottom:10px}
+.project h3{font-size:1.45rem}
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:34px;margin-top:22px;align-items:start}
+
+.browser{display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line-strong);
+  box-shadow:0 12px 30px rgba(20,32,50,.14);text-decoration:none;transition:transform .25s;background:#fff}
+.browser:hover{transform:translateY(-4px)}
+.browser-bar{display:flex;align-items:center;gap:6px;padding:9px 14px;background:#e3e7ec;font-size:.78rem;color:var(--muted)}
+.browser-bar i{width:10px;height:10px;border-radius:50%}
+.browser-bar i:nth-child(1){background:#ff5f57}.browser-bar i:nth-child(2){background:#febc2e}.browser-bar i:nth-child(3){background:#28c840}
+.browser-bar em{font-style:normal;margin-left:10px;padding:1px 12px;border-radius:6px;background:#fff;flex:1;max-width:240px}
+
+/* 品牌 × 平台 表格 */
+.matrix{width:100%;border-collapse:separate;border-spacing:0;margin-top:6px;font-size:.93rem;overflow:hidden;
+  border:1px solid var(--line);border-radius:12px;background:var(--surface-2)}
+.matrix th,.matrix td{padding:13px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.matrix tr:last-child td{border-bottom:0}
+.matrix th{background:var(--inset);font-size:.8rem;letter-spacing:1px;color:var(--muted);font-weight:700}
+.matrix td:first-child{font-weight:700;white-space:nowrap}
+.matrix td:first-child small{display:block;font-weight:400;color:var(--muted);font-size:.78rem}
+.pill{display:inline-block;font-size:.78rem;padding:2px 10px;border-radius:999px;margin:2px 4px 2px 0;
+  background:#fff;border:1px solid var(--line-strong);color:var(--soft);font-weight:600}
+.pill.main{background:var(--accent);border-color:var(--accent);color:#fff}
+.arrow{color:var(--accent-2);font-weight:700;margin:0 2px}
+
+/* 工作項目 2×2 */
+.work{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:8px}
+.work > div{padding:18px 20px;border-radius:12px;background:var(--inset);border:1px solid var(--line)}
+.work b{display:flex;align-items:center;gap:8px;margin-bottom:4px;color:var(--text)}
+.work p{color:var(--soft);font-size:.9rem}
+
+/* 問題 → 做法 → 成果 */
+.pso{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+.pso > div{padding:20px;border-radius:12px;background:var(--inset);border:1px solid var(--line)}
+.pso h5{font-size:.76rem;letter-spacing:2px;color:var(--accent-2);margin-bottom:8px;font-weight:700}
+.pso p{color:var(--soft);font-size:.92rem}
+
+/* 流程步驟 */
+.steps{counter-reset:s;display:grid;gap:10px;margin-top:8px}
+.step{display:grid;grid-template-columns:38px 1fr;gap:12px;align-items:start;padding:14px 18px;border-radius:12px;
+  background:var(--inset);border:1px solid var(--line)}
+.step::before{counter-increment:s;content:counter(s,decimal-leading-zero);font-family:'Poppins';font-weight:700;
+  color:var(--accent);font-size:1.02rem;line-height:1.6}
+.step b{display:block;color:var(--text);margin-bottom:2px}
+.step p{color:var(--soft);font-size:.9rem}
+
+/* 時程條 */
+.timeline-bar{display:flex;border-radius:10px;overflow:hidden;margin:10px 0 6px;font-size:.8rem;font-weight:700;text-align:center}
+.timeline-bar div{padding:10px 6px;color:#fff}
+.timeline-bar .t1{background:#5b8fb3;flex:2}
+.timeline-bar .t2{background:var(--accent);flex:10}
+.timeline-bar .t3{background:var(--accent-2);flex:2}
+
+/* 圖片格 */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin-top:16px}
+.gallery figure{border-radius:10px;overflow:hidden;background:#dfe4ea;border:1px solid var(--line);cursor:zoom-in}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .3s}
+.gallery.portrait img{aspect-ratio:3/4}
+.gallery figure:hover img{transform:scale(1.04)}
+.gallery figcaption{font-size:.78rem;color:var(--muted);padding:7px 10px;background:var(--surface-2)}
+
+.mini-projects{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+.mini{padding:20px;border-radius:12px;background:var(--inset);border:1px solid var(--line)}
+.mini .num{font-family:'Poppins';font-weight:700;color:var(--accent);font-size:.82rem}
+.mini b{display:block;margin:4px 0 6px}
+.mini p{color:var(--soft);font-size:.9rem}
+.mini strong{color:var(--accent)}
+
+/* ========== 經歷 ========== */
+.exp{position:relative;padding-left:28px}
+.exp::before{content:'';position:absolute;left:6px;top:10px;bottom:10px;width:2px;background:linear-gradient(var(--accent),var(--line))}
+.exp-item{position:relative;margin-bottom:20px}
+.exp-item::before{content:'';position:absolute;left:-28px;top:32px;width:14px;height:14px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px var(--bg)}
+.exp-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+.period{font-family:'Poppins';font-size:.86rem;color:var(--muted);white-space:nowrap}
+.company{color:var(--accent);font-weight:600;margin-bottom:10px}
+.roles{display:grid;gap:18px;margin-top:6px}
+.role-block{padding-left:16px;border-left:3px solid var(--accent-soft)}
+.role-block .exp-head h3{font-size:1.05rem}
+.groups{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:10px}
+.group{padding:16px;border-radius:12px;background:var(--inset);border:1px solid var(--line)}
+.group b{display:block;color:var(--text);margin-bottom:4px;font-size:.94rem}
+.group ul li{font-size:.88rem}
+
+/* ========== 技能 / 證照 / 學歷 ========== */
+.skill-row{display:grid;grid-template-columns:140px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.skill-row:last-child{border-bottom:0}
+.skill-row > b{color:var(--accent);font-size:.93rem;padding-top:2px}
+.cert-list li{font-size:.9rem}
+.edu b{display:block;font-size:1.05rem}
+.lang{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.lang:last-child{border-bottom:0}
+.lang span{color:var(--muted);text-align:right}
+
+/* ========== 頁尾 ========== */
+.footer{margin-top:72px;padding:52px 0;background:#1f2d3d;color:#e7edf4;text-align:center}
+.footer h2{font-size:1.55rem;margin-bottom:8px}
+.footer p{color:#a9b6c6;margin-bottom:20px}
+.footer .cta-row{justify-content:center}
+.footer .btn-ghost{background:transparent;color:#e7edf4;border-color:#4a5b70}
+.footer .btn-ghost:hover{border-color:#fff;color:#fff}
+.footer .btn-primary{background:#fff;color:#1f2d3d}
+.copyright{color:#7d8b9c;font-size:.8rem;margin-top:30px!important}
+
+/* 放大圖片 */
+.lightbox{position:fixed;inset:0;z-index:999;background:rgba(15,22,32,.88);display:none;place-items:center;padding:24px;cursor:zoom-out}
+.lightbox.open{display:grid}
+.lightbox img{max-width:min(1100px,100%);max-height:90vh;border-radius:10px;object-fit:contain;background:#fff}
+
+/* 淡入 */
+.js .reveal{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .55s ease}
+.js .reveal.show{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .reveal{opacity:1;transform:none;transition:none}
+  *{transition:none!important}
+}
+
+/* ========== RWD ========== */
+@media (max-width:900px){
+  .g3,.pso,.mini-projects{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:720px){
+  .nav-brand{display:none}
+  .nav .wrap{height:54px}
+  .nav-links{margin-left:0}
+  .hero{padding-top:24px}
+  .hero-card{padding:26px 22px}
+  .hero-grid{grid-template-columns:1fr;gap:20px}
+  .avatar{width:140px;order:-1}
+  .g2,.work,.groups{grid-template-columns:1fr}
+  .project,.card{padding:22px}
+  .skill-row{grid-template-columns:1fr;gap:6px}
+  section{padding-top:52px}
+  .matrix thead{display:none}
+  .matrix,.matrix tbody,.matrix tr,.matrix td{display:block;width:100%}
+  .matrix tr{border-bottom:1px solid var(--line)}
+  .matrix tr:last-child{border-bottom:0}
+  .matrix td{border-bottom:0;padding:6px 16px}
+  .matrix td:first-child{padding-top:14px}
+  .matrix td:last-child{padding-bottom:14px}
+}
+
+/* ========== 列印 / 存 PDF ========== */
+@media print{
+  @page{margin:14mm}
+  body{background:#fff;font-size:10.5pt}
+  .bg,.nav,.no-print,.lightbox,.gallery,.browser{display:none!important}
+  .card,.hero-card,.stat{box-shadow:none!important;background:#fff!important}
+  .js .reveal{opacity:1!important;transform:none!important}
+  .card,.project,.exp-item,.step,.work > div,.pso > div{break-inside:avoid}
+  .footer{background:#fff;color:#111;padding:20px 0}
+  .footer p{color:#333}
+  a{text-decoration:none}
+}
+</style>
+</head>
+<body>
+<div class="bg"></div>
+
+<!-- ========== 導覽列 ========== -->
+<nav class="nav">
+  <div class="wrap">
+    <a href="#top" class="nav-brand">林哲暉 <span>Kuke</span></a>
+    <div class="nav-links">
+      <a href="#strengths">核心能力</a>
+      <a href="#shopify">Shopify 官網</a>
+      <a href="#brands">多品牌營運</a>
+      <a href="#supply-chain">跨境供應鏈</a>
+      <a href="#erp">ERP 轉換</a>
+      <a href="#visual">視覺企劃</a>
+      <a href="#experience">經歷</a>
+      <a href="#skills">技能證照</a>
+      <a href="#contact">聯絡</a>
+    </div>
+  </div>
+</nav>
+
+<main id="top">
+<!-- ========== Hero ========== -->
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-card">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">E-commerce × Supply Chain</p>
+          <h1>林哲暉<span class="en">Kuke Lin</span></h1>
+          <p class="role">理工背景的電商與供應鏈人員</p>
+          <p class="pitch">
+            從 0 架設 Shopify 品牌官網，經營 3 個品牌、5 個電商平台，主導 ERP 系統轉換，並處理受管制商品的跨境進口查驗。
+            電子工程的訓練讓我習慣把複雜流程拆解成步驟、用數據追蹤；對服飾與精品的熱愛，讓我在意每個商品呈現給顧客的樣子。
+          </p>
+          <div class="meta">
+            <span>📍 台北市中山區</span>
+            <a href="mailto:carsonlin33@gmail.com">✉️ carsonlin33@gmail.com</a>
+            <a href="tel:0983529527">📱 0983-529-527</a>
+          </div>
+          <div class="cta-row no-print">
+            <a href="#shopify" class="btn btn-primary">看代表作品 ↓</a>
+            <a href="https://www.trigger.tw" target="_blank" rel="noopener" class="btn btn-ghost">🌐 我架設的官網 trigger.tw ↗</a>
+            <button type="button" class="btn btn-ghost" onclick="window.print()">⬇ 下載 PDF</button>
+          </div>
+        </div>
+        <div class="avatar"><img src="HEADD.jpg" alt="林哲暉大頭照"></div>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>6 年+</b><span>工作經驗，電商與供應鏈 2 年+</span></div>
+      <div class="stat"><b>3 × 5</b><span>3 個品牌 × 5 個平台：Shopify、蝦皮、momo、博客來、Pinkoi</span></div>
+      <div class="stat"><b>0 → 1</b><span>獨立架設 Shopify 品牌官網</span></div>
+      <div class="stat"><b>14 天</b><span>受管制商品進口：查驗＋報關排程</span></div>
+    </div>
+  </div>
+</header>
+
+<!-- ========== 核心能力 ========== -->
+<section id="strengths">
+  <div class="wrap">
+    <p class="eyebrow">What I Bring</p>
+    <h2 class="title">我能為團隊做的三件事</h2>
+    <div class="grid g3">
+      <div class="card card-hover skill-card reveal">
+        <div class="icon">🛒</div>
+        <h3>電商與商品營運</h3>
+        <p>從官網架設到多平台經營，負責商品上架、售價、庫存調撥、季度活動，並追蹤各品牌的銷售與消化率。</p>
+        <a href="#brands" class="proof">→ 3 個品牌 × 5 個平台</a>
+      </div>
+      <div class="card card-hover skill-card reveal">
+        <div class="icon">🚢</div>
+        <h3>跨境供應鏈</h3>
+        <p>日本商品進口、食藥署與標檢局查驗、報關行協調、第三方倉儲評估，把到貨時程排進上架計畫。</p>
+        <a href="#supply-chain" class="proof">→ 受管制商品進口查驗</a>
+      </div>
+      <div class="card card-hover skill-card reveal">
+        <div class="icon">📊</div>
+        <h3>系統與數據</h3>
+        <p>主導 ERP 系統轉換，重建商品編碼、成本與期初庫存；用銷售與庫存數據提供營運決策參考。</p>
+        <a href="#erp" class="proof">→ 輔翼 → 鼎新 ERP 轉換</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 專案 01：Shopify ========== -->
+<section id="shopify">
+  <div class="wrap">
+    <p class="eyebrow">Featured Project 01</p>
+    <h2 class="title">Shopify 品牌官網：從 0 到上線</h2>
+    <p class="lead">沒有工程師、沒有外包，一個人把品牌官網從規劃、建置到上線營運完成，現在仍持續負責日常維護。</p>
+
+    <article class="card project reveal">
+      <span class="badge">★ 代表作品</span>
+      <h3>TRIGGER 品牌官網 · trigger.tw</h3>
+      <p class="sub">Shopify · 獨立架設 · 2026 年 3 月上線</p>
+
+      <div class="split">
+        <div>
+          <a href="https://www.trigger.tw" target="_blank" rel="noopener" class="browser" aria-label="開啟 trigger.tw">
+            <div class="browser-bar"><i></i><i></i><i></i><em>www.trigger.tw</em></div>
+            <img src="trigger.png" alt="trigger.tw 官網首頁截圖">
+          </a>
+          <div class="cta-row no-print" style="margin-top:18px">
+            <a href="https://www.trigger.tw" target="_blank" rel="noopener" class="btn btn-primary">🌐 前往 trigger.tw ↗</a>
+          </div>
+        </div>
+        <div>
+          <h4 style="margin-top:0">我一手完成的事</h4>
+          <ul class="dot">
+            <li><strong>規劃：</strong>依品牌定位規劃網站架構、商品分類與購物動線</li>
+            <li><strong>建置：</strong>選定與調整主題版型，製作首頁、品牌頁與商品頁</li>
+            <li><strong>商品：</strong>上架商品、規格與庫存，與 ERP 進銷存資料對齊</li>
+            <li><strong>營運：</strong>活動頁更新、訂單處理、出貨與線上客服</li>
+            <li><strong>追蹤：</strong>用 Shopify 後台分析流量與銷售，調整商品與活動</li>
+          </ul>
+          <h4>成果</h4>
+          <ul class="check">
+            <li>從無到有完成上線，未委外架站</li>
+            <li>另將品牌 <strong>yinhao</strong> 從蝦皮賣場轉移到 Shopify 官網經營</li>
+          </ul>
+          <div class="tags" style="margin-top:16px">
+            <span class="tag">Shopify</span><span class="tag">主題版型調整</span><span class="tag">商品與庫存管理</span>
+            <span class="tag">平台轉移</span><span class="tag">Shopify Analytics</span>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ========== 專案 02：多品牌營運 ========== -->
+<section id="brands">
+  <div class="wrap">
+    <p class="eyebrow">Featured Project 02</p>
+    <h2 class="title">多品牌 × 多平台電商營運</h2>
+    <p class="lead">同時經營 3 個品牌、5 個電商平台。除了上架與訂單，也負責售價、庫存調撥、季度活動，並定期追蹤各品牌的銷售表現。</p>
+
+    <article class="card project reveal">
+      <h4 style="margin-top:0">品牌 × 平台</h4>
+      <table class="matrix">
+        <thead><tr><th>品牌</th><th>經營平台</th><th>我負責的事</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>TRIGGER<small>品牌官網</small></td>
+            <td><span class="pill main">Shopify</span></td>
+            <td>從 0 架設官網並負責日常營運</td>
+          </tr>
+          <tr>
+            <td>yinhao</td>
+            <td><span class="pill">蝦皮</span><span class="arrow">→</span><span class="pill main">Shopify</span></td>
+            <td>經營蝦皮賣場 1 年半，之後將品牌轉移到 Shopify 官網</td>
+          </tr>
+          <tr>
+            <td>豐岡鞄<small>TOYOOKA KABAN · 日本皮件</small></td>
+            <td><span class="pill">momo</span><span class="pill">Pinkoi</span><span class="pill">博客來</span></td>
+            <td>三個平台的商品上架、售價、訂單與站內廣告；並企劃秋季形象拍攝</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h4 style="margin-top:28px">商品營運：我每天在做的事</h4>
+      <div class="work">
+        <div>
+          <b>📦 庫存管理</b>
+          <p>管理公司各品牌庫存，負責調撥、補貨與庫存調整，讓各通路的庫存配置跟上銷售。</p>
+        </div>
+        <div>
+          <b>🏷️ 價格管理</b>
+          <p>設定商品售價並維護價格資料；發現價格異常時追查原因並修正。</p>
+        </div>
+        <div>
+          <b>📈 銷售分析</b>
+          <p>定期追蹤各品牌的銷售表現、商品消化率與庫存狀況，整理成分析提供營運決策參考。</p>
+        </div>
+        <div>
+          <b>🎯 活動管理</b>
+          <p>規劃並執行季度活動與快閃活動，追蹤活動成果，活動結束後做檢討分析。</p>
+        </div>
+      </div>
+
+      <h4 style="margin-top:28px">平台後台</h4>
+      <div class="gallery">
+        <figure><img src="shopify.png" alt="Shopify 後台" loading="lazy"><figcaption>Shopify 後台操作</figcaption></figure>
+        <figure><img src="shopify分析.png" alt="Shopify 分析" loading="lazy"><figcaption>Shopify 數據分析</figcaption></figure>
+        <figure><img src="蝦皮.png" alt="蝦皮後台" loading="lazy"><figcaption>蝦皮後台</figcaption></figure>
+        <figure><img src="momo.png" alt="momo 後台" loading="lazy"><figcaption>momo 後台</figcaption></figure>
+        <figure><img src="momoads.png" alt="momo 廣告" loading="lazy"><figcaption>momo 站內廣告</figcaption></figure>
+        <figure><img src="pinkoi.png" alt="Pinkoi 後台" loading="lazy"><figcaption>Pinkoi 後台</figcaption></figure>
+        <figure><img src="meta.png" alt="Meta 廣告" loading="lazy"><figcaption>Meta 廣告投放與數據</figcaption></figure>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ========== 專案 03：跨境供應鏈 ========== -->
+<section id="supply-chain">
+  <div class="wrap">
+    <p class="eyebrow">Featured Project 03</p>
+    <h2 class="title">跨境進口：受管制商品的查驗與通關</h2>
+    <p class="lead">日本品牌聯名商品裡有餐具、也有絨毛吊飾，這兩類在台灣都不能直接報關進口。我負責把查驗流程跑通，並把時程排進上架計畫。</p>
+
+    <article class="card project reveal">
+      <span class="badge">★ 代表作品</span>
+      <h3>日本聯名商品進口 · 餐具與絨毛吊飾</h3>
+      <p class="sub">角色：進口窗口，負責與日方、報關行、主管機關之間的文件與時程</p>
+
+      <div class="pso">
+        <div>
+          <h5>CHALLENGE</h5>
+          <p>餐具屬食品接觸器具，要先通過衛福部食藥署的輸入查驗，海關才會放行；絨毛吊飾可能屬標檢局應施檢驗品目。日方的國外檢驗報告在台灣不被採認，一旦漏掉，商品就會卡在海關。</p>
+        </div>
+        <div>
+          <h5>APPROACH</h5>
+          <p>進貨前先用稅則與品目查詢，判斷每個品項要走哪個機關；備齊中文標示與文件，跟報關行對齊每一份表單，讓「報驗」與「報關」同步進行，而不是一件做完才做下一件。</p>
+        </div>
+        <div>
+          <h5>RESULT</h5>
+          <p>掌握完整流程與時程：食藥署審查約 10 個工作天，整體預留 14 個工作天到貨，提前排進上架與行銷計畫。</p>
+        </div>
+      </div>
+
+      <div class="split">
+        <div>
+          <h4>我實際跑過的流程</h4>
+          <div class="steps">
+            <div class="step"><div><b>品目判定</b><p>用關港貿單一窗口「稅則稅率綜合查詢」與標檢局「品目資料案例查詢」，確認每個品項是否需要查驗、歸哪個機關。</p></div></div>
+            <div class="step"><div><b>中文標示</b><p>備齊品名、材質成分、規格、產地、淨重、製造日期與進口商資訊。</p></div></div>
+            <div class="step"><div><b>文件與用印</b><p>報關行提供衛福部與標檢局表單，每一頁、每一份都要蓋公司大小章；需要時備妥說明書正本。</p></div></div>
+            <div class="step"><div><b>報驗＋報關同步</b><p>食藥署報驗與關務署報關平行進行，取得合格證號碼後海關才放行。</p></div></div>
+            <div class="step"><div><b>時程回推</b><p>以 14 個工作天回推下單與上架日，並提醒團隊：國外報告不被採認，需在台重新檢驗的品項要提早送。</p></div></div>
+          </div>
+        </div>
+        <div>
+          <h4>時程規劃（工作天）</h4>
+          <div class="timeline-bar">
+            <div class="t1">文件 ~2</div>
+            <div class="t2">食藥署審查 ~10</div>
+            <div class="t3">放行 ~2</div>
+          </div>
+          <p class="sub">整體預留約 14 個工作天；文件補件或需在台重驗時會更長。</p>
+
+          <h4>延伸：供應鏈其他負責項目</h4>
+          <ul class="dot">
+            <li><strong>第三方倉儲：</strong>電商庫存委外倉儲（樹林），評估「件數計價」與「棧板計價」哪種較划算</li>
+            <li><strong>認證規劃：</strong>新品將申請 BSMI 與 NCC 認證，運用電子工程背景與單位溝通</li>
+            <li><strong>物流與承攬：</strong>評估物流與承攬商，控管出貨時效與成本</li>
+            <li><strong>成本控管：</strong>商品成本、關稅與運費納入定價與預算</li>
+          </ul>
+          <div class="tags" style="margin-top:16px">
+            <span class="tag">食藥署輸入查驗</span><span class="tag">BSMI 標檢局</span><span class="tag">NCC</span>
+            <span class="tag">稅則與品目查詢</span><span class="tag">報關行協調</span><span class="tag">3PL 倉儲</span>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ========== 專案 04：ERP ========== -->
+<section id="erp">
+  <div class="wrap">
+    <p class="eyebrow">Featured Project 04</p>
+    <h2 class="title">ERP 系統轉換：輔翼 → 鼎新</h2>
+    <p class="lead">我是專案負責人，從評估、資料清洗到上線測試都由我主導。</p>
+
+    <article class="card project reveal">
+      <div class="pso" style="margin-top:0">
+        <div>
+          <h5>CHALLENGE</h5>
+          <p>舊系統的商品資料散亂、重複，規格編碼不一致；商品成本與期初庫存一旦搬錯，會直接影響財務與庫存的正確性。</p>
+        </div>
+        <div>
+          <h5>APPROACH</h5>
+          <p>全面盤點舊資料，重新設計商品規格編碼；精準核算並移轉成本與期初庫存；依公司進銷存流程設定新系統，逐一模擬測試後才上線。</p>
+        </div>
+        <div>
+          <h5>RESULT</h5>
+          <p>資料結構乾淨、查詢效率大幅提升；成本計算與庫存管理變得系統化、透明。</p>
+        </div>
+      </div>
+      <div class="tags" style="margin-top:20px">
+        <span class="tag">專案管理</span><span class="tag">資料清洗</span><span class="tag">商品主檔編碼</span>
+        <span class="tag">成本與期初庫存移轉</span><span class="tag">系統測試</span><span class="tag">鼎新 ERP</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ========== 專案 05：視覺企劃 ========== -->
+<section id="visual">
+  <div class="wrap">
+    <p class="eyebrow">Project 05</p>
+    <h2 class="title">商品視覺企劃與拍攝</h2>
+    <p class="lead">從企劃書、分鏡、找攝影與妝造團隊，到現場控管與後製篩片，產出可直接用在官網、社群與廣告的素材。</p>
+
+    <article class="card project reveal">
+      <div class="mini-projects" style="margin-top:0">
+        <div class="mini">
+          <span class="num">01</span>
+          <b>棚拍商品專案</b>
+          <p>建立品牌高質感視覺，素材用於社群廣告與官網，<strong>互動率較以往提升 100%</strong>，並整理出可重複使用的拍攝 SOP。</p>
+        </div>
+        <div class="mini">
+          <span class="num">02</span>
+          <b>野餐氛圍企劃</b>
+          <p>戶外自然光情境拍攝，自選日系 Model、場景與道具，畫面符合節日主題；並檢討 Model 與受眾的匹配度。</p>
+        </div>
+        <div class="mini">
+          <span class="num">03</span>
+          <b>豐岡鞄秋季形象</b>
+          <p>針對 35–50 歲高單價客群，以民生社區為場景，打造日系簡約形象，影像與品牌調性高度契合。</p>
+        </div>
+      </div>
+      <div class="gallery portrait">
+        <figure><img src="IMG_4156.JPG" alt="棚拍成品照" loading="lazy"><figcaption>棚拍成品</figcaption></figure>
+        <figure><img src="IMG_4154.JPG" alt="棚拍成品照" loading="lazy"><figcaption>棚拍成品</figcaption></figure>
+        <figure><img src="IMG_4150.JPG" alt="棚拍成品照" loading="lazy"><figcaption>棚拍成品</figcaption></figure>
+        <figure><img src="IMG_4140.PNG" alt="社群成品" loading="lazy"><figcaption>社群貼文成品</figcaption></figure>
+        <figure><img src="TOYOOKA.PNG" alt="豐岡鞄形象" loading="lazy"><figcaption>豐岡鞄秋季形象</figcaption></figure>
+      </div>
+      <div class="gallery" style="grid-template-columns:1fr">
+        <figure><img src="TOYOOKA2.PNG" alt="豐岡鞄形象" loading="lazy" style="aspect-ratio:auto"><figcaption>豐岡鞄秋季形象</figcaption></figure>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ========== 經歷 ========== -->
+<section id="experience">
+  <div class="wrap">
+    <p class="eyebrow">Experience</p>
+    <h2 class="title">工作經歷</h2>
+    <p class="lead">在同一家公司從門市一路做到店長，再轉到電商與供應鏈，接觸了從顧客端到進貨端的完整流程。</p>
+
+    <div class="exp">
+      <div class="exp-item reveal">
+        <div class="card">
+          <div class="exp-head"><h3>保羅費樂國際股份有限公司</h3><span class="period">2022.09 – 現在</span></div>
+          <p class="company">服飾與配件品牌代理</p>
+          <div class="roles">
+            <div class="role-block">
+              <div class="exp-head"><h3>電商與供應鏈管理</h3><span class="period">2024.08 – 現在</span></div>
+              <div class="groups">
+                <div class="group"><b>🛒 電商平台營運</b><ul class="dot">
+                  <li>獨立架設並營運 Shopify 官網 trigger.tw</li>
+                  <li>yinhao 蝦皮經營 1 年半，後轉移至 Shopify</li>
+                  <li>豐岡鞄 momo、Pinkoi、博客來 三平台經營</li>
+                  <li>Google Ads、Meta Ads 投放與成效評估</li>
+                </ul></div>
+                <div class="group"><b>🏷️ 商品營運</b><ul class="dot">
+                  <li>各品牌庫存管理、調撥、補貨與調整</li>
+                  <li>商品售價設定、價格資料維護與異常排查</li>
+                  <li>追蹤各品牌銷售、消化率與庫存，提供決策參考</li>
+                  <li>季度與快閃活動規劃執行，追蹤成效並檢討</li>
+                </ul></div>
+                <div class="group"><b>🚢 供應鏈與進出口</b><ul class="dot">
+                  <li>進出口、報關與受管制商品查驗</li>
+                  <li>物流、承攬商與第三方倉儲評估</li>
+                  <li>商品成本與預算控制</li>
+                </ul></div>
+                <div class="group"><b>📊 系統與數據</b><ul class="dot">
+                  <li>主導 ERP 系統轉換（輔翼 → 鼎新）</li>
+                  <li>競品與市場趨勢追蹤</li>
+                  <li>社群內容、短影音與直播</li>
+                </ul></div>
+              </div>
+            </div>
+            <div class="role-block">
+              <div class="exp-head"><h3>門市店長</h3><span class="period">2023.09 – 2024.07</span></div>
+              <ul class="dot">
+                <li>管理 5–8 人團隊：招募、培訓、排班與績效</li>
+                <li>制定營業目標，用銷售數據調整商品陳列與促銷</li>
+                <li>庫存管理、客訴處理與會員經營</li>
+              </ul>
+            </div>
+            <div class="role-block">
+              <div class="exp-head"><h3>門市人員</h3><span class="period">2022.09 – 2023.08</span></div>
+              <ul class="dot">
+                <li>門市接待與商品銷售，兼任社群媒體經營與提案簡報</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="exp-item reveal">
+        <div class="card">
+          <div class="exp-head"><h3>技嘉科技 GIGABYTE</h3><span class="period">2019.09 – 2021.09</span></div>
+          <p class="company">電腦維修工程師</p>
+          <ul class="dot">
+            <li>主機板、顯示卡維修與電子設備檢修</li>
+            <li>配電裝修維護，改善設備問題並提升功能</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item reveal">
+        <div class="card">
+          <div class="exp-head"><h3>隆成電子材料行</h3><span class="period">2018.06 – 2018.08</span></div>
+          <p class="company" style="margin-bottom:0">門市人員（暑期）</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 技能與證照 ========== -->
+<section id="skills">
+  <div class="wrap">
+    <p class="eyebrow">Skills &amp; Certifications</p>
+    <h2 class="title">技能與證照</h2>
+    <div class="grid g2">
+      <div class="card reveal">
+        <h3 style="margin-bottom:6px">專業技能</h3>
+        <div class="skill-row"><b>電商平台</b><div class="tags"><span class="tag">Shopify</span><span class="tag">蝦皮</span><span class="tag">momo</span><span class="tag">博客來</span><span class="tag">Pinkoi</span></div></div>
+        <div class="skill-row"><b>商品營運</b><div class="tags"><span class="tag">庫存調撥補貨</span><span class="tag">價格管理</span><span class="tag">消化率分析</span><span class="tag">活動企劃</span></div></div>
+        <div class="skill-row"><b>廣告與數據</b><div class="tags"><span class="tag">Google Ads</span><span class="tag">Meta Ads</span><span class="tag">Google Analytics</span><span class="tag">SEO</span></div></div>
+        <div class="skill-row"><b>供應鏈與系統</b><div class="tags"><span class="tag">鼎新 ERP</span><span class="tag">輔翼 ERP</span><span class="tag">進口查驗與報關</span><span class="tag">Excel</span><span class="tag">Google Sheets</span></div></div>
+        <div class="skill-row"><b>內容與設計</b><div class="tags"><span class="tag">Canva</span><span class="tag">短影音</span><span class="tag">影片剪輯</span><span class="tag">拍攝企劃</span></div></div>
+        <div class="skill-row"><b>技術背景</b><div class="tags"><span class="tag">HTML</span><span class="tag">C / C++</span><span class="tag">Linux</span><span class="tag">網路設定</span><span class="tag">硬體維修</span></div></div>
+      </div>
+      <div class="card reveal">
+        <h3>證照</h3>
+        <h4>Google 行銷</h4>
+        <ul class="check cert-list">
+          <li>Google Ads 搜尋廣告認證、多媒體廣告認證</li>
+          <li>Google AdWords 認證</li>
+          <li>Google Analytics 個人認證資格（GAIQ）</li>
+        </ul>
+        <h4>AI</h4>
+        <ul class="check cert-list">
+          <li>Introduction to Generative AI／Responsible AI — Google Cloud</li>
+          <li>Career Essentials in Generative AI — Microsoft &amp; LinkedIn</li>
+          <li>Artificial Intelligence Fundamentals — IBM SkillsBuild</li>
+        </ul>
+        <h4>電子技術（理工背景）</h4>
+        <ul class="check cert-list">
+          <li>乙級：數位電子、電腦硬體裝修</li>
+          <li>丙級：工業電子、網路架設、電腦硬體裝修</li>
+          <li>電子元件拆銲能力認證（實用級）</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="grid g2" style="margin-top:20px">
+      <div class="card reveal edu">
+        <h3 style="margin-bottom:12px">學歷</h3>
+        <div style="margin-bottom:14px">
+          <b>國立臺北科技大學　電子工程系</b>
+          <span class="sub">2018.09 – 2022.06 · 學士</span>
+        </div>
+        <div>
+          <b>私立二信高中　電機科</b>
+          <span class="sub">2015.09 – 2018.06</span>
+        </div>
+      </div>
+      <div class="card reveal">
+        <h3 style="margin-bottom:6px">語言</h3>
+        <div class="lang"><b>中文</b><span>母語</span></div>
+        <div class="lang"><b>英文</b><span>中等 · 可讀寫商務 email</span></div>
+        <div class="lang"><b>日文</b><span>中等 · 可與日方往來溝通</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 工作之外 ========== -->
+<section id="life">
+  <div class="wrap">
+    <p class="eyebrow">Beyond Work</p>
+    <h2 class="title">工作之外</h2>
+    <p class="lead">熱愛穿搭與美的事物，喜歡看電影、戲劇與探索世界。也擔任過設計系專題的外拍模特，以及校園服裝週的設計師助理，協助控管時間與後台模特兒。</p>
+    <div class="gallery portrait reveal">
+      <figure><img src="model1.jpg" alt="外拍模特" loading="lazy"><figcaption>設計系專題外拍</figcaption></figure>
+      <figure><img src="model2.jpg" alt="外拍模特" loading="lazy"><figcaption>設計系專題外拍</figcaption></figure>
+      <figure><img src="sss (1).jpg" alt="服裝週後台" loading="lazy"><figcaption>服裝週設計師助理</figcaption></figure>
+      <figure><img src="CANVA.png" alt="生活照" loading="lazy"><figcaption>生活</figcaption></figure>
+      <figure><img src="CANVA2.png" alt="生活照" loading="lazy"><figcaption>生活</figcaption></figure>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ========== 聯絡 ========== -->
+<footer class="footer" id="contact">
+  <div class="wrap">
+    <h2>謝謝你看到這裡</h2>
+    <p>歡迎與我聯絡，期待有機會進一步聊聊。</p>
+    <div class="cta-row">
+      <a href="mailto:carsonlin33@gmail.com" class="btn btn-primary">✉️ carsonlin33@gmail.com</a>
+      <a href="tel:0983529527" class="btn btn-ghost">📱 0983-529-527</a>
+      <button type="button" class="btn btn-ghost no-print" onclick="window.print()">⬇ 下載 PDF</button>
+    </div>
+    <p class="copyright">© 林哲暉 Kuke Lin</p>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" aria-hidden="true"><img alt=""></div>
+
+<script>
+(function () {
+  document.documentElement.classList.add('js');
+
+  // 淡入：區塊一露出就顯示
+  const reveals = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); io.unobserve(e.target); } });
+    }, { threshold: 0, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach(el => io.observe(el));
+  } else {
+    reveals.forEach(el => el.classList.add('show'));
+  }
+  window.addEventListener('beforeprint', () => reveals.forEach(el => el.classList.add('show')));
+
+  // 導覽列：目前所在區塊高亮
+  const links = [...document.querySelectorAll('.nav-links a')];
+  const targets = links.map(a => document.querySelector(a.hash)).filter(Boolean);
+  const bar = document.querySelector('.nav-links');
+  let last = null;
+  const setActive = () => {
+    const y = window.scrollY + 120;
+    let current = null;
+    targets.forEach(t => { if (t.getBoundingClientRect().top + window.scrollY <= y) current = t; });
+    if (current === last) return;
+    last = current;
+    links.forEach(a => {
+      const on = !!current && a.hash === '#' + current.id;
+      a.classList.toggle('active', on);
+      if (on) bar.scrollLeft = a.offsetLeft - (bar.clientWidth - a.offsetWidth) / 2;
+    });
+  };
+  window.addEventListener('scroll', setActive, { passive: true });
+  setActive();
+
+  // 點圖片放大
+  const lb = document.getElementById('lightbox');
+  const lbImg = lb.querySelector('img');
+  document.querySelectorAll('.gallery img').forEach(img => {
+    img.addEventListener('click', () => { lbImg.src = img.src; lbImg.alt = img.alt; lb.classList.add('open'); });
+  });
+  lb.addEventListener('click', () => lb.classList.remove('open'));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('open'); });
+})();
+</script>
+</body>
+</html>
